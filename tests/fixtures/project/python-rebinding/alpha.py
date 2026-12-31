@@ -1,0 +1,2 @@
+dup = "alpha"
+shadowed = "alpha"

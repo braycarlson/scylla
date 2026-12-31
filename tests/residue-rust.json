@@ -1,0 +1,227 @@
+[
+  {
+    "fixture": "bat/tests/snapshots/sample.modified.rs",
+    "category": "not-rust",
+    "reason": "The file is not valid UTF-8; it is a byte snapshot `bat` keeps to exercise its own encoding path. The oracle cannot read it, so it is residue rather than a defect."
+  },
+  {
+    "fixture": "bat/tests/syntax-tests/highlighted/Rust/output.rs",
+    "category": "not-rust",
+    "reason": "The file is `bat`'s recorded highlighting output: every token is wrapped in ANSI colour escapes, so the bytes are a terminal transcript rather than a Rust module. `syn` rejects it too, which is what makes it residue rather than a defect."
+  },
+  {
+    "fixture": "cargo/tests/testsuite/script/rustc_fixtures/fence-unclosed-6.rs",
+    "category": "not-rust",
+    "reason": "Cargo frontmatter error fixture containing an unclosed frontmatter fence and a non-ASCII emoji outside a literal. rustc 1.100.0 (--edition 2024) rejects it, and scylla classifies the invalid character to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/byte_char_literals.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: an empty byte literal `b''`, a byte literal holding a raw newline, and byte literals holding several characters or an invalid escape (`b'spam'`, `b'\\x0ff'`). syn and rustc 1.97.1 (`empty character literal`) both reject the file, and scylla classifies the first malformed literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/char_literals.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: character literals holding several characters (`'hello'`), an empty literal `''`, a raw newline, and invalid escapes. syn and rustc 1.97.1 (`character literal may only contain one codepoint`) both reject the file, and scylla classifies the first malformed literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/incomplete_frontmatter_before_unicode.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture containing `--- -│`, where the box-drawing character is not a valid Rust token start. rustc 1.100.0 (--edition 2024) rejects it (`unknown start of token`), and scylla classifies the character to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/lifetime_starts_with_a_number.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture containing `'1 '1lifetime`, where a quote followed by a digit is an unterminated character literal. rustc 1.100.0 (--edition 2024) rejects it (`E0762 unterminated character literal`), and scylla classifies the lone quote to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_byte_at_eof.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the byte literal `b'` ends immediately at EOF. rustc 1.100.0 (--edition 2024) rejects it (`E0763 unterminated byte constant`), and scylla classifies the unclosed literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_byte_with_ascii_escape.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the byte literal `b'\\x7f` never closes before the end of the file. syn and rustc 1.97.1 (`E0763 unterminated byte constant`) both reject it, and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_byte_with_ferris.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the byte literal `b'🦀` never closes before EOF. rustc 1.100.0 (--edition 2024) rejects it (`E0763 unterminated byte constant`), and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_byte_with_slash.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the byte literal `b'\\` never closes before the end of the file. syn and rustc 1.97.1 (`E0763 unterminated byte constant`) both reject it, and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_byte_with_slash_n.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the byte literal `b'\\n` never closes before the end of the file. syn and rustc 1.97.1 (`E0763 unterminated byte constant`) both reject it, and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_byte_with_slash_single_quote.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the byte literal `b'\\'` escapes its own closing quote and never closes. syn and rustc 1.97.1 (`E0763 unterminated byte constant`) both reject it, and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_byte_with_space.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the byte literal `b' ` never closes before EOF. rustc 1.100.0 (--edition 2024) rejects it (`E0763 unterminated byte constant`), and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_byte_with_unicode_escape.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the byte literal `b'\\u{20AA}` never closes before the end of the file. syn and rustc 1.97.1 (`E0763 unterminated byte constant`) both reject it, and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_char_at_eof.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: a lone `'` ends immediately at EOF. rustc 1.100.0 (--edition 2024) rejects it (`E0762 unterminated character literal`), and scylla classifies the lone quote to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_char_with_ascii_escape.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the character literal `'\\x7f` never closes before the end of the file. syn and rustc 1.97.1 (`E0762 unterminated character literal`) both reject it, and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_char_with_ferris.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the character literal `'🦀` never closes before EOF. rustc 1.100.0 (--edition 2024) rejects it (`E0762 unterminated character literal`), and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_char_with_slash.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the character literal `'\\` never closes before the end of the file. syn and rustc 1.97.1 (`E0762 unterminated character literal`) both reject it, and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_char_with_slash_n.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the character literal `'\\n` never closes before the end of the file. syn and rustc 1.97.1 (`E0762 unterminated character literal`) both reject it, and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_char_with_slash_single_quote.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the character literal `'\\'` escapes its own closing quote and never closes. syn and rustc 1.97.1 (`E0762 unterminated character literal`) both reject it, and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_char_with_space.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the character literal `' ` never closes before EOF. rustc 1.100.0 (--edition 2024) rejects it (`E0762 unterminated character literal`), and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unclosed_char_with_unicode_escape.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: the character literal `'\\u{20AA}` never closes before the end of the file. syn and rustc 1.97.1 (`E0762 unterminated character literal`) both reject it, and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unstarted_raw_byte_string_at_eof.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: `br##` at EOF has no opening quote. rustc 1.100.0 (--edition 2024) rejects it (`prefix `br` is unknown`), and scylla classifies `br` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unstarted_raw_byte_string_with_ascii.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: `br## I lack a quote!` has no opening quote after the hashes. rustc 1.100.0 (--edition 2024) rejects it (`prefix `br` is unknown`), and scylla classifies `br` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unstarted_raw_string_at_eof.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: `r##` at EOF has no opening quote. rustc 1.100.0 (--edition 2024) rejects it (`prefix `r` is unknown`), and scylla classifies `r` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unstarted_raw_string_with_ascii.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: `r## I lack a quote!` has no opening quote after the hashes. rustc 1.100.0 (--edition 2024) rejects it (`prefix `r` is unknown`), and scylla classifies `r` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/lexer/err/unterminated_string_unknown_prefix.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's lexer error fixture: an unclosed string literal turns FLAGS before a quote on a later line into an unknown prefix token. rustc 1.100.0 (--edition 2024) rejects it (`prefix `FLAGS` is unknown`), and scylla classifies `FLAGS` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/parser/inline/err/bad_asm_expr.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's internal `builtin#asm` fixture joins `builtin` and `#` with no space, which edition 2021 and 2024 reserve as an unknown prefix. rustc 1.100.0 (--edition 2024) rejects it (`prefix `builtin` is unknown`), and scylla classifies `builtin` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/parser/inline/ok/asm_expr.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's internal `builtin#asm` fixture joins `builtin` and `#` with no space, which edition 2021 and 2024 reserve as an unknown prefix. rustc 1.100.0 (--edition 2024) rejects it (`prefix `builtin` is unknown`), and scylla classifies `builtin` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/parser/inline/ok/asm_kinds.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's internal `builtin#asm` fixture joins `builtin` and `#` with no space, which edition 2021 and 2024 reserve as an unknown prefix. rustc 1.100.0 (--edition 2024) rejects it (`prefix `builtin` is unknown`), and scylla classifies `builtin` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/parser/inline/ok/asm_label.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's internal `builtin#asm` fixture joins `builtin` and `#` with no space, which edition 2021 and 2024 reserve as an unknown prefix. rustc 1.100.0 (--edition 2024) rejects it (`prefix `builtin` is unknown`), and scylla classifies `builtin` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/parser/inline/ok/asm_sym_paren.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's internal `builtin#asm` fixture joins `builtin` and `#` with no space, which edition 2021 and 2024 reserve as an unknown prefix. rustc 1.100.0 (--edition 2024) rejects it (`prefix `builtin` is unknown`), and scylla classifies `builtin` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/parser/inline/ok/builtin_expr.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's internal `builtin#` fixture joins `builtin` and `#` with no space, which edition 2021 and 2024 reserve as an unknown prefix. rustc 1.100.0 (--edition 2024) rejects it (`prefix `builtin` is unknown`), and scylla classifies `builtin` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/parser/inline/ok/format_args_named_arg_keyword.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's internal `builtin#format_args` fixture joins `builtin` and `#` with no space, which edition 2021 and 2024 reserve as an unknown prefix. rustc 1.100.0 (--edition 2024) rejects it (`prefix `builtin` is unknown`), and scylla classifies `builtin` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/parser/inline/ok/global_asm.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's internal `builtin#global_asm` fixture joins `builtin` and `#` with no space, which edition 2021 and 2024 reserve as an unknown prefix. rustc 1.100.0 (--edition 2024) rejects it (`prefix `builtin` is unknown`), and scylla classifies `builtin` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/parser/inline/ok/lambda_expr.rs",
+    "category": "shape",
+    "reason": "The fixture writes `static async || {};` and `static async move || {};` in statement position. syn accepts both as closures, while rustc 1.100.0 (--edition 2024) starts a static item and rejects `async`. scylla follows rustc, so its statement census and walk differ from syn's in those two statements."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/parser/inline/ok/offset_of_parens.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's internal `builtin#offset_of` fixture joins `builtin` and `#` with no space, which edition 2021 and 2024 reserve as an unknown prefix. rustc 1.100.0 (--edition 2024) rejects it (`prefix `builtin` is unknown`), and scylla classifies `builtin` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/parser/inline/ok/pattern_type.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's internal `builtin#pattern_type` fixture joins `builtin` and `#` with no space, which edition 2021 and 2024 reserve as an unknown prefix. rustc 1.100.0 (--edition 2024) rejects it (`prefix `builtin` is unknown`), and scylla classifies `builtin` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/parser/test_data/parser/ok/0055_dot_dot_dot.rs",
+    "category": "shape",
+    "reason": "`let ():::X = ();` writes three colons with no space. syn splits them as `:` then `::X` and accepts the file; rustc 1.97.1 lexes `::` then `:` and rejects it (`expected identifier, found `:``). scylla lexes the colons the way rustc does, so its walk differs from syn's in this one statement."
+  },
+  {
+    "fixture": "rust-analyzer/crates/syntax/test_data/parser/fuzz-failures/0002.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's parser fuzz regression `!('\\`: a character literal opened inside a macro invocation never closes. syn and rustc 1.97.1 (`E0762 unterminated character literal`) both reject it, and scylla classifies the open literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/syntax/test_data/parser/fuzz-failures/0003.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's parser fuzz regression `if'\\xɿ`: a character literal with a truncated `\\x` escape that never closes. syn and rustc 1.97.1 (`prefix `if` is unknown`) both reject it, and scylla classifies the literal to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/syntax/test_data/reparse/fuzz-failures/0001.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's reparse fuzz regression with `bb` directly before a double quote: `bb` is an unknown prefix in edition 2021 and 2024. rustc 1.100.0 (--edition 2024) rejects it (`prefix `bb` is unknown`), and scylla classifies `bb` to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/syntax/test_data/reparse/fuzz-failures/0003.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's reparse fuzz regression: the file carries a NUL byte after `__`. syn and rustc 1.97.1 (`unknown start of token: \\u{0}`) both reject it, and scylla classifies the NUL to an ErrorToken."
+  },
+  {
+    "fixture": "rust-analyzer/crates/syntax/test_data/reparse/fuzz-failures/0005.rs",
+    "category": "not-rust",
+    "reason": "rust-analyzer's reparse fuzz regression: the byte literal `b'` holding a control byte never closes. syn and rustc 1.97.1 (`E0763 unterminated byte constant`) both reject it, and scylla classifies the open literal to an ErrorToken."
+  }
+]

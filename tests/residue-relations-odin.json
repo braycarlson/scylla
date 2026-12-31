@@ -1,0 +1,137 @@
+[
+    {
+        "fixture": "odin/base/runtime/internal.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt refuses this file, so there is no reference output. A line comment behind an operand inside parentheses moves behind the closing one, as odinfmt does in other files, and the next pass puts a space before it."
+    },
+    {
+        "fixture": "odin/core/c/libc/threads.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/core/odin/parser/parser.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/core/rexcode/ir/spirv/builder.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/core/rexcode/ir/spirv/tablegen/gen.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/core/sys/darwin/Foundation/NSWindow.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/core/sys/info/cpu_darwin_arm64.odin",
+        "category": "odinfmt-dropped-token",
+        "reason": "odinfmt writes an empty result list `-> ()` as no result, and the output is byte-identical to odinfmt's."
+    },
+    {
+        "fixture": "odin/core/sys/posix/arpa_inet.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/core/testing/runner.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/core/text/match/strlib.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/core/time/datetime/datetime.odin",
+        "category": "odinfmt-dropped-token",
+        "reason": "odinfmt writes the flag once for a field whose names each carry `#any_int`. The flag belongs to the whole field in both spellings, and the output is byte-identical to odinfmt's."
+    },
+    {
+        "fixture": "odin/core/time/datetime/validation.odin",
+        "category": "odinfmt-dropped-token",
+        "reason": "odinfmt writes the flag once for a field whose names each carry `#any_int`. The flag belongs to the whole field in both spellings, and the output is byte-identical to odinfmt's."
+    },
+    {
+        "fixture": "odin/core/time/time.odin",
+        "category": "odinfmt-dropped-token",
+        "reason": "odinfmt writes the flag once for a field whose names each carry `#any_int`. The flag belongs to the whole field in both spellings, and the output is byte-identical to odinfmt's."
+    },
+    {
+        "fixture": "odin/tests/core/net/test_core_net.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/tests/core/time/test_core_time.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/tests/internal/test_bit_field.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/tests/issues/test_issue_7073-1.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/tests/issues/test_issue_sysv_abi.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/vendor/kb_text_shape/kb_text_shape_types.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/vendor/miniaudio/device_io_types.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/vendor/raylib/raylib.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/vendor/raylib/rlgl/rlgl.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/vendor/sdl2/sdl_pixels.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/vendor/stb/truetype/stb_truetype.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/vendor/stb/vorbis/stb_vorbis.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    },
+    {
+        "fixture": "odin/vendor/wgpu/wgpu.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first in the same way: the space before a block comment that opens a line goes. The first pass here differs from odinfmt's only in a comment between an arrow and its result, which odinfmt drops."
+    },
+    {
+        "fixture": "odin/vendor/windows/XAudio2/hrtfapoapi.odin",
+        "category": "reference-unstable",
+        "reason": "odinfmt's own second pass over this file differs from its first, and the two passes here are byte-identical to odinfmt's two: a fixed point would be a divergence from the reference."
+    }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "fixture": "fastapi/docs/en/docs/css/termynal.css",
+    "category": "oracle",
+    "reason": "scylla records a keyframes use in a vendor prefixed `animation` or `animation-name` (SCYLLA-938), because browsers resolve the prefixed property against the same keyframes names. The oracle in tools/oracle-css/dump.mjs reads only the unprefixed `animation-name`, so it misses `-webkit-animation: blink 1s infinite`."
+  },
+  {
+    "fixture": "playwright/tests/assets/stress/static/css/main.073c9b0a.css",
+    "category": "oracle",
+    "reason": "scylla records a keyframes use in a vendor prefixed `animation` or `animation-name` (SCYLLA-938), because browsers resolve the prefixed property against the same keyframes names. The oracle in tools/oracle-css/dump.mjs reads only the unprefixed `animation-name`, so it misses the prefixed use of `App-logo-spin`."
+  },
+  {
+    "fixture": "svelte/packages/svelte/tests/css/samples/keyframes-autoprefixed/expected.css",
+    "category": "oracle",
+    "reason": "scylla records a keyframes use in a vendor prefixed `animation` or `animation-name` (SCYLLA-938), because browsers resolve the prefixed property against the same keyframes names. The oracle in tools/oracle-css/dump.mjs reads only the unprefixed `animation-name`, so it misses the `-webkit-animation` uses of `svelte-xyz-why` and `not-defined-here`."
+  }
+]

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="238" viewBox="0 0 288 238" role="img" aria-label="scylla">
+    <title>scylla</title>
+    <defs>
+        <linearGradient id="scylla-mark-on-light-1" gradientUnits="userSpaceOnUse" x1="144" y1="2.5" x2="144" y2="170.707">
+            <stop offset="0.000" stop-color="#65BAE4"/>
+            <stop offset="0.354" stop-color="#53AAE3"/>
+            <stop offset="0.672" stop-color="#7990E4"/>
+            <stop offset="0.870" stop-color="#6B6AE3"/>
+        </linearGradient>
+        <linearGradient id="scylla-mark-on-light-2" gradientUnits="userSpaceOnUse" x1="144" y1="163.244" x2="144" y2="220.394">
+            <stop offset="0.000" stop-color="#05A8E8"/>
+            <stop offset="0.438" stop-color="#4E84E7"/>
+            <stop offset="1.000" stop-color="#5358DB"/>
+        </linearGradient>
+        <linearGradient id="scylla-mark-on-light-3" gradientUnits="userSpaceOnUse" x1="144" y1="178.609" x2="144" y2="220.394">
+            <stop offset="0.000" stop-color="#3F6AD0"/>
+            <stop offset="0.516" stop-color="#4452CE"/>
+            <stop offset="1.000" stop-color="#4942CC"/>
+        </linearGradient>
+        <linearGradient id="scylla-mark-on-light-4" gradientUnits="userSpaceOnUse" x1="144" y1="201.865" x2="144" y2="226.772">
+            <stop offset="0.000" stop-color="#434CBF"/>
+            <stop offset="0.510" stop-color="#4046B8"/>
+            <stop offset="1.000" stop-color="#3F42B4"/>
+        </linearGradient>
+    </defs>
+    <path fill="url(#scylla-mark-on-light-1)" d="M144 2.5L127 57.5L137.5 54.088L137.5 112.5A21 21 0 0 1 95.5 112.5L95.5 102.589A55 55 0 0 0 71.996 57.5A55 55 0 0 1 82.5 89.828L82.5 112.5A34 34 0 0 0 116.5 146.5A21 21 0 0 1 137.5 167.5L137.5 170.707A152 152 0 0 1 150.5 165.079L150.5 167.5A21 21 0 0 1 171.5 146.5A34 34 0 0 0 205.5 112.5L205.5 89.828A55 55 0 0 1 216.004 57.5A55 55 0 0 0 192.5 102.589L192.5 112.5A21 21 0 0 1 150.5 112.5L150.5 54.088L161 57.5Z"/>
+    <path fill="#3F74DB" d="M2.669 194.286A89 89 0 0 1 41.861 184.117A34 34 0 0 1 60.514 189.153A89 89 0 0 0 84.601 199.453A55 55 0 0 1 44.913 193.752A34 34 0 0 0 25.495 189.433A89 89 0 0 0 2.669 194.286Z"/>
+    <path fill="url(#scylla-mark-on-light-2)" d="M18.837 201.748A89 89 0 0 0 59.851 208.347A144 144 0 0 0 126.621 185.995A144 144 0 0 1 200.765 163.272A89 89 0 0 1 251.127 177.4A144 144 0 0 0 284.485 193.234A89 89 0 0 1 249.619 201.188A34 34 0 0 1 230.917 196.069A55 55 0 0 0 194.207 188.312A144 144 0 0 0 146.887 203.651A144 144 0 0 1 62.024 219.333A89 89 0 0 1 18.837 201.748Z"/>
+    <path fill="url(#scylla-mark-on-light-3)" d="M284.485 193.234A144 144 0 0 1 249.797 195.114A21 21 0 0 1 240.119 192.001A89 89 0 0 0 151.024 189.212A233 233 0 0 1 49.292 216.824A89 89 0 0 0 62.024 219.333A144 144 0 0 0 146.887 203.651A144 144 0 0 1 194.207 188.312A55 55 0 0 1 230.917 196.069A34 34 0 0 0 249.619 201.188A89 89 0 0 0 284.485 193.234Z"/>
+    <path fill="url(#scylla-mark-on-light-4)" d="M173.437 201.865A144 144 0 0 1 217.268 211.676A55 55 0 0 0 250.605 213.952A89 89 0 0 0 274.219 204.409A89 89 0 0 1 242.745 223.631A55 55 0 0 1 184.533 209.635A34 34 0 0 0 173.437 201.865Z"/>
+    <path fill="#3D47B5" d="M137.5 215.495L144 235.5L150.5 215.495L150.5 210.79A152 152 0 0 1 137.5 216.891Z"/>
+</svg>

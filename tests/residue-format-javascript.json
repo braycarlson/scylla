@@ -1,0 +1,22 @@
+[
+    {
+        "fixture": "exports.js",
+        "category": "duplicate-default-export",
+        "reason": "the fixture stacks eight export default declarations in one module, which violates ES2025 module early errors, so the formatter rejects it as invalid source."
+    },
+    {
+        "fixture": "expressions.js",
+        "category": "biome-line-breaking",
+        "reason": "biome refuses the file: `-value ** 2` puts a unary operator immediately before an exponentiation, which does not parse, so the golden beside it is not the oracle's own output and the fixture is not comparable."
+    },
+    {
+        "fixture": "imports.js",
+        "category": "duplicate-export",
+        "reason": "the fixture declares `export const value = 1` and then re-exports `export { value }`, which violates ES2025 module early errors, so the formatter rejects it as invalid source."
+    },
+    {
+        "fixture": "jsx_attributes.js",
+        "category": "biome-jsx-layout",
+        "reason": "biome refuses the file: an empty expression container in an attribute position does not parse, so the golden beside it is not the oracle's own output and the fixture is not comparable."
+    }
+]

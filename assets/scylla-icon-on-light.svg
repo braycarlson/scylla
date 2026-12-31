@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="scylla">
+    <title>scylla</title>
+    <defs>
+        <linearGradient id="scylla-icon-on-light-1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1024">
+            <stop offset="0.000" stop-color="#F0F3F9"/>
+            <stop offset="1.000" stop-color="#DDE3EF"/>
+        </linearGradient>
+        <linearGradient id="scylla-icon-on-light-2" gradientUnits="userSpaceOnUse" x1="512" y1="195.567" x2="512" y2="652.446">
+            <stop offset="0.000" stop-color="#65BAE4"/>
+            <stop offset="0.354" stop-color="#53AAE3"/>
+            <stop offset="0.672" stop-color="#7990E4"/>
+            <stop offset="0.870" stop-color="#6B6AE3"/>
+        </linearGradient>
+        <linearGradient id="scylla-icon-on-light-3" gradientUnits="userSpaceOnUse" x1="512" y1="632.175" x2="512" y2="787.403">
+            <stop offset="0.000" stop-color="#05A8E8"/>
+            <stop offset="0.438" stop-color="#4E84E7"/>
+            <stop offset="1.000" stop-color="#5358DB"/>
+        </linearGradient>
+        <linearGradient id="scylla-icon-on-light-4" gradientUnits="userSpaceOnUse" x1="512" y1="673.908" x2="512" y2="787.403">
+            <stop offset="0.000" stop-color="#3F6AD0"/>
+            <stop offset="0.516" stop-color="#4452CE"/>
+            <stop offset="1.000" stop-color="#4942CC"/>
+        </linearGradient>
+        <linearGradient id="scylla-icon-on-light-5" gradientUnits="userSpaceOnUse" x1="512" y1="737.074" x2="512" y2="804.726">
+            <stop offset="0.000" stop-color="#434CBF"/>
+            <stop offset="0.510" stop-color="#4046B8"/>
+            <stop offset="1.000" stop-color="#3F42B4"/>
+        </linearGradient>
+    </defs>
+    <rect width="1024" height="1024" rx="225" fill="url(#scylla-icon-on-light-1)"/>
+    <path fill="url(#scylla-icon-on-light-2)" d="M512 195.567L465.825 344.956L494.345 335.689L494.345 494.345A57.039 57.039 0 0 1 380.266 494.345L380.266 467.425A149.389 149.389 0 0 0 316.425 344.956A149.389 149.389 0 0 1 344.956 432.765L344.956 494.345A92.35 92.35 0 0 0 437.305 586.695A57.039 57.039 0 0 1 494.345 643.734L494.345 652.446A412.857 412.857 0 0 1 529.655 637.157L529.655 643.734A57.039 57.039 0 0 1 586.695 586.695A92.35 92.35 0 0 0 679.044 494.345L679.044 432.765A149.389 149.389 0 0 1 707.575 344.956A149.389 149.389 0 0 0 643.734 467.425L643.734 494.345A57.039 57.039 0 0 1 529.655 494.345L529.655 335.689L558.175 344.956Z"/>
+    <path fill="#3F74DB" d="M128.122 716.49A241.739 241.739 0 0 1 234.573 688.868A92.35 92.35 0 0 1 285.239 702.547A241.739 241.739 0 0 0 350.661 730.523A149.389 149.389 0 0 1 242.864 715.04A92.35 92.35 0 0 0 190.122 703.309A241.739 241.739 0 0 0 128.122 716.49Z"/>
+    <path fill="url(#scylla-icon-on-light-3)" d="M172.035 736.759A241.739 241.739 0 0 0 283.438 754.681A391.128 391.128 0 0 0 464.795 693.97A391.128 391.128 0 0 1 666.182 632.249A241.739 241.739 0 0 1 802.975 670.624A391.128 391.128 0 0 0 893.581 713.633A241.739 241.739 0 0 1 798.878 735.235A92.35 92.35 0 0 1 748.082 721.332A149.389 149.389 0 0 0 648.369 700.264A391.128 391.128 0 0 0 519.841 741.926A391.128 391.128 0 0 1 289.34 784.52A241.739 241.739 0 0 1 172.035 736.759Z"/>
+    <path fill="url(#scylla-icon-on-light-4)" d="M893.581 713.633A391.128 391.128 0 0 1 799.363 718.74A57.039 57.039 0 0 1 773.074 710.282A241.739 241.739 0 0 0 531.08 702.708A632.867 632.867 0 0 1 254.757 777.705A241.739 241.739 0 0 0 289.34 784.52A391.128 391.128 0 0 0 519.841 741.926A391.128 391.128 0 0 1 648.369 700.264A149.389 149.389 0 0 1 748.082 721.332A92.35 92.35 0 0 0 798.878 735.235A241.739 241.739 0 0 0 893.581 713.633Z"/>
+    <path fill="url(#scylla-icon-on-light-5)" d="M591.956 737.074A391.128 391.128 0 0 1 711.008 763.723A149.389 149.389 0 0 0 801.557 769.905A241.739 241.739 0 0 0 865.696 743.985A241.739 241.739 0 0 1 780.208 796.196A149.389 149.389 0 0 1 622.094 758.18A92.35 92.35 0 0 0 591.956 737.074Z"/>
+    <path fill="#3D47B5" d="M494.345 774.097L512 828.433L529.655 774.097L529.655 761.317A412.857 412.857 0 0 1 494.345 777.889Z"/>
+</svg>

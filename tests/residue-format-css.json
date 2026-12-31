@@ -1,0 +1,7 @@
+[
+  {
+    "fixture": "declarations.css",
+    "category": "biome-value-syntax",
+    "reason": "The fixture writes `filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffff')`, Internet Explorer's filter syntax rather than a CSS value. biome's parser reports an error over it and refuses the file outright, so the golden beside it holds the source rather than an oracle printing and there is nothing to compare against. scylla reads the value as the CSS Syntax specification does and prints it, which is what makes the row residue rather than a defect."
+  }
+]

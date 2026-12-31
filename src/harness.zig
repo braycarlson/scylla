@@ -1,0 +1,11 @@
+pub const adversarial_test = @import("harness/adversarial_test.zig");
+pub const extraction_python_test = @import("harness/extraction_python_test.zig");
+pub const extraction_template_test = @import("harness/extraction_template_test.zig");
+pub const failing_io_test = @import("harness/failing_io_test.zig");
+pub const format_tests = @import("harness/format_tests.zig");
+pub const frozen_test = @import("harness/frozen_test.zig");
+pub const layout_test = @import("harness/layout_test.zig");
+pub const reachability_test = @import("harness/reachability_test.zig");
+pub const relations_semantic_test = @import("harness/relations_semantic_test.zig");
+pub const relations_syntax_test = @import("harness/relations_syntax_test.zig");
+pub const tidy = @import("harness/tidy.zig");

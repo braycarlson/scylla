@@ -1,0 +1,32 @@
+[
+    {
+        "fixture": "go/internal/types/testdata/check/funcinference.go",
+        "category": "gofmt-two-pass",
+        "reason": "The file writes a single-line function declaration whose signature holds a multi-member struct or interface type and an empty body `{}`. gofmt 1.26.5 expands the type on pass one while keeping `{}` on one line, then breaks `{}` onto two lines on pass two and converges on pass three. scylla matches gofmt on every pass."
+    },
+    {
+        "fixture": "go/internal/types/testdata/check/issues1.go",
+        "category": "gofmt-two-pass",
+        "reason": "The file writes a single-line function declaration whose signature holds a multi-member struct or interface type and an empty body `{}`. gofmt 1.26.5 expands the type on pass one while keeping `{}` on one line, then breaks `{}` onto two lines on pass two and converges on pass three. scylla matches gofmt on every pass."
+    },
+    {
+        "fixture": "go/internal/types/testdata/examples/constraints.go",
+        "category": "gofmt-two-pass",
+        "reason": "The file writes a single-line function declaration whose signature holds a multi-member struct or interface type and an empty body `{}`. gofmt 1.26.5 expands the type on pass one while keeping `{}` on one line, then breaks `{}` onto two lines on pass two and converges on pass three. scylla matches gofmt on every pass."
+    },
+    {
+        "fixture": "go/internal/types/testdata/fixedbugs/issue39725.go",
+        "category": "gofmt-two-pass",
+        "reason": "The file writes a single-line function declaration whose signature holds a multi-member struct or interface type and an empty body `{}`. gofmt 1.26.5 expands the type on pass one while keeping `{}` on one line, then breaks `{}` onto two lines on pass two and converges on pass three. scylla matches gofmt on every pass."
+    },
+    {
+        "fixture": "go/internal/types/testdata/fixedbugs/issue47127.go",
+        "category": "gofmt-two-pass",
+        "reason": "The file writes a single-line function declaration whose signature holds a multi-member struct or interface type and an empty body `{}`. gofmt 1.26.5 expands the type on pass one while keeping `{}` on one line, then breaks `{}` onto two lines on pass two and converges on pass three. scylla matches gofmt on every pass."
+    },
+    {
+        "fixture": "go/internal/types/testdata/fixedbugs/issue47411.go",
+        "category": "gofmt-two-pass",
+        "reason": "The file writes a single-line function declaration whose signature holds a multi-member struct or interface type and an empty body `{}`. gofmt 1.26.5 expands the type on pass one while keeping `{}` on one line, then breaks `{}` onto two lines on pass two and converges on pass three. scylla matches gofmt on every pass."
+    }
+]

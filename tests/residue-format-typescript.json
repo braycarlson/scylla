@@ -1,0 +1,22 @@
+[
+    {
+        "fixture": "exports.ts",
+        "category": "duplicate-default-export",
+        "reason": "the fixture stacks eight export default declarations in one module, which violates ES2025 and TypeScript module early errors, so the formatter rejects it as invalid source."
+    },
+    {
+        "fixture": "expressions.ts",
+        "category": "biome-line-breaking",
+        "reason": "biome refuses the file: `-value ** 2` puts a unary operator immediately before an exponentiation, which does not parse, so the golden beside it is not the oracle's own output and the fixture is not comparable."
+    },
+    {
+        "fixture": "control_flow.ts",
+        "category": "biome-line-breaking",
+        "reason": "biome refuses the file: a `with` statement is not allowed in strict mode, so the golden beside it is not the oracle's own output and the fixture is not comparable."
+    },
+    {
+        "fixture": "flow.ts",
+        "category": "invalid-typescript",
+        "reason": "the fixture uses Flow `?string` and `*` type syntax (TS17020 and TS8020), which is invalid TypeScript, so the formatter rejects it as invalid source."
+    }
+]

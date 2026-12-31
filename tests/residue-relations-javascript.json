@@ -1,0 +1,12 @@
+[
+    {
+        "fixture": "prettier/tests/format/js/comments/empty-statements.js",
+        "category": "reference-moves-comments",
+        "reason": "biome prints the comments of this file in another order than its source, and the order here is biome's. The relation test compares them as a set."
+    },
+    {
+        "fixture": "prettier/tests/format/js/ignore/issue-10661.js",
+        "category": "reference-moves-comments",
+        "reason": "biome prints the comments of this file in another order than its source, and the order here is biome's. The relation test compares them as a set."
+    }
+]

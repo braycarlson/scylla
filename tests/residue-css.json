@@ -1,0 +1,147 @@
+[
+  {
+    "fixture": "bat/tests/syntax-tests/highlighted/CSS/style.css",
+    "category": "not-css",
+    "reason": "The file is `bat`'s recorded highlighting output: every token is wrapped in ANSI colour escapes, so the bytes are a terminal transcript rather than a CSS source file. The tree-sitter grammar reports an error on the first escape byte, which is what makes it residue rather than a defect."
+  },
+  {
+    "fixture": "go/cmd/vendor/github.com/google/pprof/internal/driver/html/common.css",
+    "category": "not-css",
+    "reason": "The file is a Go `html/template` source that carries the `.css` extension: it writes `{{/* Used to disable events when a modal dialog is displayed */}}` inside its rules, and a template action is not CSS. The tree-sitter grammar reports an ERROR over each action, which is what makes it residue rather than a defect."
+  },
+  {
+    "fixture": "jquery/test/data/testsuite.css",
+    "category": "grammar",
+    "reason": "CSS Syntax Level 3 section 4.3.6 (consume a url token) reads an unquoted `url(` through its closing parenthesis as one token, which is what scylla does (SCYLLA-967). tree-sitter-css splits the unquoted `url(1x1.jpg)` into an integer `1` and a name `x1.jpg`, so its walk holds an `integer_value` that the source does not write."
+  },
+  {
+    "fixture": "prettier/tests/format/css/front-matter/custom-parser.css",
+    "category": "grammar",
+    "reason": "The file opens with YAML front matter, `title: Title` between two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads the fences and the YAML as selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/css/front-matter/embedded-language-formatting/yaml.css",
+    "category": "grammar",
+    "reason": "The file opens with YAML front matter, `title: Hello` between two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads the fences and the YAML as selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/css/front-matter/empty.css",
+    "category": "grammar",
+    "reason": "The file opens with empty front matter, two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads both fences as type selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/css/loose/loose.css",
+    "category": "grammar",
+    "reason": "CSS Syntax Level 3 section 4.3.6 (consume a url token) reads an unquoted `url(` through its closing parenthesis as one token, which is what scylla does (SCYLLA-967). The file writes `url(` around `var( audience-network-checkbox-image)`, and an open parenthesis inside an unquoted url makes a bad-url-token that ends at the first `)`. tree-sitter-css reads a nested call there and reports no error, while scylla refuses the url."
+  },
+  {
+    "fixture": "prettier/tests/format/css/stylefmt-repo/data-url/data-url.css",
+    "category": "grammar",
+    "reason": "CSS Syntax Level 3 section 4.3.6 (consume a url token) reads an unquoted `url(` through its closing parenthesis as one token, which is what scylla does (SCYLLA-967). tree-sitter-css splits the unquoted `url(data:image/png;base64,iVBORw0KGg)` at its semicolon and comma into three values."
+  },
+  {
+    "fixture": "prettier/tests/format/css/yaml/comment_after.css",
+    "category": "grammar",
+    "reason": "The file opens with YAML front matter, `title: Title` between two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads the fences and the YAML as selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/css/yaml/empty.css",
+    "category": "grammar",
+    "reason": "The file opens with empty front matter, two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads both fences as type selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/css/yaml/empty_newlines.css",
+    "category": "grammar",
+    "reason": "The file opens with empty front matter, two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads both fences as type selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/css/yaml/ignore.css",
+    "category": "grammar",
+    "reason": "The file opens with YAML front matter, `hello: world` between two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads the fences and the YAML as selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/css/yaml/malformed-2.css",
+    "category": "grammar",
+    "reason": "The file opens with YAML front matter, `foo: bar` between two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads the fences and the YAML as selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/css/yaml/with_comments.css",
+    "category": "grammar",
+    "reason": "The file opens with YAML front matter, `title: Title` between two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads the fences and the YAML as selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/css/yaml/without-newline-after.css",
+    "category": "grammar",
+    "reason": "The file opens with YAML front matter, `title: Title` between two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads the fences and the YAML as selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/css/yaml/yaml.css",
+    "category": "grammar",
+    "reason": "The file opens with YAML front matter, `title: Title` between two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads the fences and the YAML as selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/misc/insert-pragma/css/front-matter.css",
+    "category": "grammar",
+    "reason": "The file opens with YAML front matter, `something` between two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads the fences and the YAML as selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/misc/require-pragma/css/empty-front-matter-with-pragma.css",
+    "category": "grammar",
+    "reason": "The file opens with empty front matter, two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads both fences as type selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/misc/require-pragma/css/empty-front-matter-without-pragma.css",
+    "category": "grammar",
+    "reason": "The file opens with empty front matter, two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads both fences as type selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/misc/require-pragma/css/front-matter-with-pragma.css",
+    "category": "grammar",
+    "reason": "The file opens with YAML front matter, `something` between two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads the fences and the YAML as selectors that lead the first rule."
+  },
+  {
+    "fixture": "prettier/tests/format/misc/require-pragma/css/front-matter-without-pragma.css",
+    "category": "grammar",
+    "reason": "The file opens with YAML front matter, `something` between two lines of `---`, which is not CSS: prettier and Jekyll take the block out before the stylesheet is read, and so does scylla (SCYLLA-1946). tree-sitter-css reads the fences and the YAML as selectors that lead the first rule."
+  },
+  {
+    "fixture": "tigerbeetle/src/docs_website/assets/style/style.css",
+    "category": "grammar",
+    "reason": "The file nests `@container (max-width: 224px) { ... }` inside a rule's block. tree-sitter-css 0.23 predates container queries and cannot read a bare `feature_query` as an `at_rule`'s only query in block position, so it reports an ERROR over `(max-width: 224px)` and the oracle has no walk to compare against."
+  },
+  {
+    "fixture": "vscode/extensions/copilot/src/extension/prompts/node/test/fixtures/view.summarized.css",
+    "category": "grammar",
+    "reason": "The file is one of Copilot's summarized prompt fixtures, which write `{…}` for an elided body. The horizontal ellipsis is a valid CSS identifier code point, so the block holds a lone name and no colon; the CSS Syntax specification recovers from that by dropping the declaration, which is what scylla does, while tree-sitter-css reports an ERROR over the ellipsis and the oracle has no walk to compare against. postcss refuses the file outright on `Unknown word …`, so the runner's arbiter cannot clear the row either."
+  },
+  {
+    "fixture": "vscode/src/vs/platform/files/test/node/fixtures/service/some_utf16le.css",
+    "category": "not-css",
+    "reason": "The file is a UTF-16 encoding fixture for the editor file service: every other byte is a NUL from the two-byte code units, so the bytes are not a UTF-8 CSS source at all. The lexer reports an error token on the first NUL, which is what makes it residue rather than a defect."
+  },
+  {
+    "fixture": "vscode/src/vs/workbench/services/search/test/node/fixtures/some_utf16be.css",
+    "category": "not-css",
+    "reason": "The file is a UTF-16 encoding fixture for the editor file service: every other byte is a NUL from the two-byte code units, so the bytes are not a UTF-8 CSS source at all. The lexer reports an error token on the first NUL, which is what makes it residue rather than a defect."
+  },
+  {
+    "fixture": "vscode/src/vs/workbench/services/search/test/node/fixtures/some_utf16le.css",
+    "category": "not-css",
+    "reason": "The file is a UTF-16 encoding fixture for the editor file service: every other byte is a NUL from the two-byte code units, so the bytes are not a UTF-8 CSS source at all. The lexer reports an error token on the first NUL, which is what makes it residue rather than a defect."
+  },
+  {
+    "fixture": "vscode/src/vs/workbench/services/textfile/test/node/encoding/fixtures/some_utf16be.css",
+    "category": "not-css",
+    "reason": "The file is a UTF-16 encoding fixture for the editor file service: every other byte is a NUL from the two-byte code units, so the bytes are not a UTF-8 CSS source at all. The lexer reports an error token on the first NUL, which is what makes it residue rather than a defect."
+  },
+  {
+    "fixture": "vscode/src/vs/workbench/services/textfile/test/node/encoding/fixtures/some_utf16le.css",
+    "category": "not-css",
+    "reason": "The file is a UTF-16 encoding fixture for the editor file service: every other byte is a NUL from the two-byte code units, so the bytes are not a UTF-8 CSS source at all. The lexer reports an error token on the first NUL, which is what makes it residue rather than a defect."
+  },
+  {
+    "fixture": "zod/packages/docs/app/global.css",
+    "category": "grammar",
+    "reason": "The file writes `@source '../node_modules/fumadocs-ui/dist/**/*.js';`, a Tailwind 4 at-rule whose only argument is a string. tree-sitter-css 0.23 accepts neither a string as an `at_rule` query nor a `postcss_statement` in top-level position, so it reports an ERROR that runs from the terminating semicolon into the next rule and the oracle has no walk to compare against."
+  }
+]

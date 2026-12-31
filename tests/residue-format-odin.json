@@ -1,0 +1,7 @@
+[
+    {
+        "fixture": "directives.odin",
+        "category": "odinfmt-dropped-directive",
+        "reason": "The file writes two directives before one block (`#no_bounds_check #no_type_assert {`). odinfmt keeps only the first and loses the second, which changes what the compiler checks; scylla keeps both."
+    }
+]
